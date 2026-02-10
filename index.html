@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <!-- Essencial para que o navegador entenda o tamanho da tela do celular -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Site Moderno Responsivo</title>
+
+    <style>
+
+       
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#"></a></li>
+                <li><a href="#"></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        
+        <section>
+            <h1>Compare os Preços</h1>
+             <div class="beer-calculator">
+                <div class="option" id="opt1">
+                    <h3>Opção A</h3>
+                    <input type="text" id="nome1" placeholder="Marca (ex: Skol 473)">
+                    <input type="number" id="ml1" placeholder="ML (ex: 350)">
+                    <input type="number" id="price1" placeholder="Preço (ex: 3.50)">
+                </div>
+                
+                <div class="option" id="opt2">
+                    <h3>Opção B</h3>
+                    <input type="text" id="nome2" placeholder="Marca (ex: Brahma 550)">
+                    <input type="number" id="ml2" placeholder="ML (ex: 473)">
+                    <input type="number" id="price2" placeholder="Preço (ex: 4.50)">
+                </div>
+                
+                <button onclick="comparar()">Qual é mais barata?</button>
+                <button onclick="limparCampos()" style="background: #ccc;">Nova comparação</button>
+                <div id="resultado"></div>
+                <hr>
+                
+            </div>
+           
+            <article>
+                <h2></h2>
+                <p></p>
+                
+            </article>
+        </section>
+        <aside>
+            <h3>Histórico de Consultas</h3>
+            <div id="historico"></div>
+            
+        </aside>
+    </main>
+    <footer style="text-align: center;">
+        <p>&copy; 2026 </p>
+    </footer>
+     <script src="js/script.js"></script>
+    
+</body>
+</html>
